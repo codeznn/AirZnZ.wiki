@@ -1,4 +1,3 @@
-
 store = {
   session: {},
   spots: {
@@ -6,9 +5,6 @@ store = {
       [spotId]: {
         spotData,
       },
-      optionalOrderedList: [],
-    },
-    
     singleSpot: {
       spotData,
       SpotImages: [imagesData],
@@ -16,9 +12,9 @@ store = {
         ownerData,
       },
     },
-  },
- 
-  reviews: {
+  }
+
+reviews: {
     spot: {
       [reviewId]: {
         reviewData,
@@ -29,7 +25,6 @@ store = {
       },
       optionalOrderedList: [],
     },
-   
     user: {
       [reviewId]: {
         reviewData,
@@ -43,4 +38,4 @@ store = {
       },
       optionalOrderedList: [],
     },
-  }
+  },
